@@ -1,0 +1,5 @@
+{
+  "name": "Advocate Booking System",
+  "description": "A web platform where clients can search for, view profiles of, and book advocates for legal consultations or case representation. Advocates can manage their profiles, availability, and bookings.",
+  "requestFramePermissions": []
+}
